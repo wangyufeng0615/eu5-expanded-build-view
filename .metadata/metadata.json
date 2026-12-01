@@ -1,0 +1,13 @@
+{
+  "name": "Expanded Build View (1.4)",
+  "id": "h2o_expanded_build_view",
+  "version": "1.0.0",
+  "supported_game_version": "1.4.*",
+  "picture": "thumbnail.png",
+  "short_description": "Clean-room 1.4 rebuild of Expanded Build View: adds always-visible Control and Market Access indicators to every build location row while preserving all 1.4 profit, efficiency, and RGO builder features.",
+  "tags": [
+    "User Interface"
+  ],
+  "relationships": [],
+  "game_custom_data": {}
+}

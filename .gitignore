@@ -1,0 +1,4 @@
+steam_upload.vdf
+*.bak
+*.log
+__pycache__/
