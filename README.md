@@ -1,10 +1,12 @@
-# Expanded Build View (1.4)
+# Expanded Build View (Continued)
 
 A clean-room Europa Universalis V (`1.4.*`) UI mod that displays always-visible **Control %** and **Market Access %** indicators on every location row in the Build in Location view, while preserving all 1.4.9 profit, production efficiency, RGO, and auto-expand functionality.
 
 ## Credits & Inspiration
 
 Inspired by **Expanded Build View** by **LazyIcarus** (`3610757528`). All GUI code in this repository is rebuilt from scratch against EU5 `1.4.9` vanilla `build_location_lateralview.gui`.
+
+If the original author returns and wishes to take over, merge, or have this page taken down, please leave a comment and I will comply immediately.
 
 ## What Was Fixed & Improved for 1.4
 
@@ -16,3 +18,7 @@ Inspired by **Expanded Build View** by **LazyIcarus** (`3610757528`). All GUI co
 
 1. Replace placeholders in `steam_upload.vdf.template` and save as `steam_upload.vdf` (ignored by git).
 2. Upload via Paradox Launcher or `steamcmd +login <user> +workshop_build_item steam_upload.vdf +quit`.
+
+## Steam Workshop
+
+- Steam Workshop (private test build): https://steamcommunity.com/sharedfiles/filedetails/?id=3849137947

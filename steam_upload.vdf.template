@@ -1,11 +1,11 @@
 "workshopitem"
 {
 	"appid"		"3450310"
-	"publishedfileid"		"0"
+	"publishedfileid"		"3849137947"
 	"contentfolder"		"<ABS_PATH_TO_MOD_FOLDER>"
-	"previewfile"		"<ABS_PATH_TO_MOD_FOLDER>\\thumbnail.png"
-	"visibility"		"0"
-	"title"		"Expanded Build View (1.4)"
+	"previewfile"		"<ABS_PATH_TO_MOD_FOLDER>/thumbnail.png"
+	"visibility"		"2"
+	"title"		"Expanded Build View (Continued)"
 	"description"		"Clean-room 1.4 rebuild of Expanded Build View: adds always-visible Control and Market Access indicators to every build location row while preserving all 1.4 profit, efficiency, and RGO builder features."
-	"changenote"		"Initial 1.4 clean-room release."
+	"changenote"		"v1.0.0: Initial clean-room Continued release."
 }
