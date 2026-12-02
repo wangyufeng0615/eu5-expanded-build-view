@@ -4,7 +4,7 @@
   "version": "1.0.1",
   "supported_game_version": "1.4.*",
   "picture": "thumbnail.png",
-  "short_description": "Clean-room 1.4 rebuild of Expanded Build View: adds always-visible Control and Market Access indicators to every build location row while preserving all 1.4 profit, efficiency, and RGO builder features.",
+  "short_description": "EU5 1.4.* continuation of Expanded Build View: adds always-visible Control and Market Access indicators to every build location row while preserving all 1.4 profit, efficiency, and RGO builder features.",
   "tags": [
     "User Interface"
   ],
