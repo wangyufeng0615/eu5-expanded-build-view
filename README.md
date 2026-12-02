@@ -19,6 +19,12 @@ If the original author returns and wishes to take over, merge, or have this page
 1. Replace placeholders in `steam_upload.vdf.template` and save as `steam_upload.vdf` (ignored by git).
 2. Upload via Paradox Launcher or `steamcmd +login <user> +workshop_build_item steam_upload.vdf +quit`.
 
-## Steam Workshop
+## Steam Workshop & Links
 
-- Steam Workshop (private test build): https://steamcommunity.com/sharedfiles/filedetails/?id=3849137947
+- Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3849137947
+- GitHub Repository: https://github.com/wangyufeng0615/eu5-expanded-build-view
+- Original Mod by LazyIcarus: https://steamcommunity.com/sharedfiles/filedetails/?id=3610757528
+
+## License
+
+MIT License (see [LICENSE](LICENSE)).
