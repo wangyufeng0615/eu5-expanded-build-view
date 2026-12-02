@@ -10,7 +10,7 @@ template build_location_entry {
 		}
 		card_header_button_04 = {
 			layoutpolicy_vertical = expanding
-			size = { 45 -1 }
+			size = { 40 -1 }
 
 			enabled = "[ObjectsEqual(LocationToBuildItem.GetBuilding.GetOwner, Player.Self)]"
 			tooltip_enabled = no
@@ -18,7 +18,7 @@ template build_location_entry {
 			piechart = {
 				visible = "[LocationToBuildItem.HasBuilding]"
 				using = bg_circle_piechart
-				size = { 35 35 }
+				size = { 32 32 }
 				datacontext = "[LocationToBuildItem.GetBuilding]"
 				using = piechart_angles
 				parentanchor = center
@@ -98,8 +98,8 @@ template build_location_entry {
 				datacontext = "[LocationToBuildItem.GetBuilding]"
 				datacontext = "[LocationToBuildItem.GetBuildingType]"
 				layoutpolicy_horizontal = expanding
-				margin = {3 0}
-				margin_right = 5
+				margin = {2 0}
+				margin_right = 3
 
 				hbox = { #Location Card
 					background = {
@@ -120,11 +120,11 @@ template build_location_entry {
 					}
 
 					card_header_button_04 = {
-						size = { 136 48 }
+						size = { 124 48 }
 						
 						vbox = {
 							using = layoutpolicy_expanding
-							margin = { 6 0 }
+							margin = { 4 0 }
 							spacing = 3
 
 							expand = {}
@@ -193,7 +193,8 @@ template build_location_entry {
 								}
 
 								widget = {
-									size = { 38 16 }
+									size = { 36 16 }
+									layoutpolicy_horizontal = expanding
 									hbox = {
 										spacing = 1
 										text_single = {
@@ -219,7 +220,8 @@ template build_location_entry {
 								}
 
 								widget = {
-									size = { 44 16 }
+									visible = "[And(Not(LocationToBuildItem.GetBuildingType.GetPopType.IsPeasant), Not(LocationToBuildItem.GetBuildingType.GetPopType.IsSlaves))]"
+									size = { 42 16 }
 									hbox = {
 										spacing = 1
 										text_single = {
@@ -280,11 +282,11 @@ template build_location_entry {
 				}
 
 				hbox = { # Always-visible Control & Market Access
-					spacing = 2
+					spacing = 1
 					margin_left = 2
 
 					widget = {
-						size = { 28 46 }
+						size = { 26 46 }
 						tooltipwidget = {
 							using = location_control_tooltip
 						}
@@ -298,7 +300,7 @@ template build_location_entry {
 							margin_top = 3
 							spacing = 1
 							piechart = {
-								size = { 24 24 }
+								size = { 22 22 }
 								alwaystransparent = yes
 								using = piechart_angles
 
@@ -326,7 +328,7 @@ template build_location_entry {
 							}
 
 							text_single = {
-								size = { 28 14 }
+								size = { 26 14 }
 								autoresize = no
 								align = center|nobaseline
 								fontsize = 11
@@ -336,7 +338,7 @@ template build_location_entry {
 					}
 
 					widget = {
-						size = { 28 46 }
+						size = { 26 46 }
 						tooltipwidget = {
 							using = location_market_tooltip
 						}
@@ -345,7 +347,7 @@ template build_location_entry {
 							margin_top = 3
 							spacing = 1
 							piechart = {
-								size = { 24 24 }
+								size = { 22 22 }
 								alwaystransparent = yes
 								using = piechart_angles
 
@@ -373,7 +375,7 @@ template build_location_entry {
 							}
 
 							text_single = {
-								size = { 28 14 }
+								size = { 26 14 }
 								autoresize = no
 								align = center|nobaseline
 								fontsize = 11
@@ -431,7 +433,7 @@ template build_location_entry {
 				}
 
 				vbox = {
-					margin = { 5 0 }
+					margin = { 2 0 }
 					visible = "[ObjectsEqual(LocationToBuildItem.GetBuilding.GetOwner, Player.Self)]"	
 					layoutpolicy_vertical = expanding
 					button_square_checkbox = {
@@ -595,12 +597,12 @@ template build_location_entry {
 
 				hbox = { #upkeep
 					visible = "[And(LocationToBuildItem.HasConstructedBuildingLevels, Not(LocationToBuildItem.GetBuildingType.IsProducing))]"
-					margin_left = 10
+					margin_left = 4
 
 					text_single = {
 						visible = "[LocationToBuildItem.GetBuildingType.GrantsControl]"
-						maximumsize = { 56 18 }
-						minimumsize = { 56 18 }
+						maximumsize = { 50 18 }
+						minimumsize = { 50 18 }
 						fontsize = 14
 						raw_text = "[Building.GetControlNetValue|+=<2]@gold_balance!"
 						tooltipwidget = {
@@ -620,8 +622,8 @@ template build_location_entry {
 					}
 					text_single = {
 						visible = "[Not(LocationToBuildItem.GetBuildingType.GrantsControl)]"
-						maximumsize = { 56 18 }
-						minimumsize = { 56 18 }
+						maximumsize = { 50 18 }
+						minimumsize = { 50 18 }
 						fontsize = 14
 						raw_text = "#R [Building.GetUpkeep|2]#!@expense!"
 						tooltipwidget = {
@@ -629,7 +631,7 @@ template build_location_entry {
 						}
 					}
 					text_single = {
-						size = { 56 18 }
+						size = { 50 18 }
 						align = nobaseline|right
 						autoresize = no
 						fontsize = 14
@@ -659,10 +661,10 @@ template build_location_entry {
 
 				hbox = {
 					visible = "[And3(Not(LocationToBuildItem.HasConstructedBuildingLevels), Not(LessThanOrEqualTo_CFixedPoint(GetBuildingControlIncomeInLocation(LocationToBuildItem.GetBuildingType, LocationToBuildItem.GetLocation), '(CFixedPoint)0')), Not(LocationToBuildItem.GetBuildingType.IsProducing))]"
-					margin_left = 10
+					margin_left = 4
 					text_single = {
-						maximumsize = { 56 18 }
-						minimumsize = { 56 18 }
+						maximumsize = { 50 18 }
+						minimumsize = { 50 18 }
 						fontsize = 14
 						raw_text = "[GetBuildingControlNetInLocation(LocationToBuildItem.GetBuildingType, LocationToBuildItem.GetLocation)|+=<2]@gold_balance!"
 						tooltipwidget = {
@@ -689,7 +691,7 @@ template build_location_entry {
 
 
 				widget = { #efficiency
-					size = { 60 -1 }
+					size = { 54 -1 }
 					visible = "[And(Not(And(LocationToBuildItem.IsForeignBuilding, LocationToBuildItem.GetLocation.GetOwner.IsValid)), Or(Not(LocationToBuildItem.GetBuildingType.GrantsControl), LocationToBuildItem.GetBuildingType.IsProducing))]"
 					layoutpolicy_vertical = expanding
 					vbox = {
@@ -704,7 +706,7 @@ template build_location_entry {
 							spacing = 6
 							item = {
 								text_single = {
-									size = { 56 18 }
+									size = { 50 18 }
 									autoresize = no
 									#raw_text = "[Building.GetBuildingProductionEfficiency(ActiveProductionMethod.GetMethod)|+=2%]@efficiency!"
 									text = "BUILDING_PROD_EFFICIENCY"
@@ -729,7 +731,7 @@ template build_location_entry {
 
 						text_single = { #unbuilt
 							visible = "[And(LocationToBuildItem.ShowProfit, Not(LocationToBuildItem.HasConstructedBuildingLevels))]"
-							size = { 56 18 }
+							size = { 50 18 }
 							autoresize = no
 							default_format = "@bold!"
 							fontsize = 14
@@ -795,9 +797,9 @@ template build_location_entry {
 
 				hbox = {
 					visible = "[LocationToBuildItem.GetBuildingType.IsProducing]"
-					margin = { 5 0 }
+					margin = { 2 0 }
 					widget = { #profit
-						size = { 56 39 }
+						size = { 50 39 }
 						hbox = { #built
 							visible = "[And(LocationToBuildItem.ShowProfit, LocationToBuildItem.HasConstructedBuildingLevels)]"
 							expand = {}
@@ -809,7 +811,7 @@ template build_location_entry {
 									using = BuildingProfit_Tooltip
 								}
 								text_single = {
-									size = { 56 18 }
+									size = { 50 18 }
 									align = nobaseline|right
 									autoresize = no
 									fontsize = 14
@@ -820,7 +822,7 @@ template build_location_entry {
 									}
 								}
 								text_single = {
-									size = { 56 18 }
+									size = { 50 18 }
 									align = nobaseline|right
 									autoresize = no
 									fontsize = 14
@@ -833,7 +835,7 @@ template build_location_entry {
 							}
 							text_single = { #unprofitable and not subsidized
 								visible = "[And(LessThanOrEqualTo_CFixedPoint(Building.GetProfit, '(CFixedPoint)0'), Not(Building.IsSubsidized))]"
-								maximumsize = { 56 18 }
+								maximumsize = { 50 18 }
 								fontsize = 14
 								raw_text = "[Building.GetProfitPerLevel|+=2]@wealth!"
 								sort_by_highlight = {
@@ -846,7 +848,7 @@ template build_location_entry {
 							}
 							text_single = { # subsidized
 								visible = "[And(LessThanOrEqualTo_CFixedPoint(Building.GetProfit, '(CFixedPoint)0'), Building.IsSubsidized)]"
-								maximumsize = { 56 18 }
+								maximumsize = { 50 18 }
 								fontsize = 14
 								raw_text = "#L [Building.GetProfitPerLevel|2]#!@wealth!"
 								sort_by_highlight = {
@@ -869,7 +871,7 @@ template build_location_entry {
 								}
 								text_single = {
 									visible = "[Not(LessThan_CFixedPoint(GetBuildingTypeProfitInLocation(BuildingType.Self, Location.Self), '(CFixedPoint)0'))]"
-									size = { 56 18 }
+									size = { 50 18 }
 									align = nobaseline|right
 									autoresize = no
 									fontsize = 14
@@ -881,7 +883,7 @@ template build_location_entry {
 								}
 								text_single = {
 									visible = "[LessThan_CFixedPoint(GetBuildingTypeProfitInLocation(BuildingType.Self, Location.Self), '(CFixedPoint)0')]"
-									size = { 56 18 }
+									size = { 50 18 }
 									align = nobaseline|right
 									autoresize = no
 									fontsize = 14
@@ -899,7 +901,7 @@ template build_location_entry {
 	
 								text_single = {
 									visible = "[Not(LessThan_CFixedPoint(GetBuildingTypeProfitInLocation(BuildingType.Self, Location.Self), '(CFixedPoint)0'))]"
-									size = { 56 18 }
+									size = { 50 18 }
 									align = nobaseline|right
 									autoresize = no
 									fontsize = 14
@@ -918,7 +920,7 @@ template build_location_entry {
 				widget = { #builder
 					visible = "[Not(And(LocationToBuildItem.HasBuilding, LocationToBuildItem.GetBuilding.CanPlayerUpgrade))]"
 					layoutpolicy_vertical = expanding
-					size = { 120 -1 }
+					size = { 110 -1 }
 					alwaystransparent = no
 					filter_mouse = left|right
 					widget = {
@@ -936,8 +938,8 @@ template build_location_entry {
 						}
 						
 						hbox = {
-							spacing = 5
-							margin = {5 0}
+							spacing = 3
+							margin = {3 0}
 							
 							button_square_minus = {
 								size = { 21 21 }
@@ -1255,7 +1257,7 @@ template build_location_entry {
 				widget = { #upgrader
 					visible = "[And(LocationToBuildItem.HasBuilding, LocationToBuildItem.GetBuilding.CanPlayerUpgrade)]"
 					layoutpolicy_vertical = expanding
-					size = { 120 -1 }
+					size = { 110 -1 }
 					alwaystransparent = no
 					filter_mouse = left|right
 

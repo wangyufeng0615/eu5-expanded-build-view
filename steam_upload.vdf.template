@@ -7,5 +7,5 @@
 	"visibility"		"2"
 	"title"		"Expanded Build View (Continued)"
 	"description"		"Clean-room 1.4 rebuild of Expanded Build View: adds always-visible Control and Market Access indicators to every build location row while preserving all 1.4 profit, efficiency, and RGO builder features."
-	"changenote"		"v1.0.0: Initial clean-room Continued release."
+	"changenote"		"v1.0.1: Verified in EU5 1.4.9 in-game; tightened row layout so the right-side build (+) button and rural population counts never clip, refreshed cover artwork, and added author permission credits."
 }
